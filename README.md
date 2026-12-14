@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://github.com/paopaogod/AI_SMISHING/releases/tag/v1.0"><img src="./assets/btn-download.svg" width="240" alt="Download APK v1.0" /></a>
   &nbsp;
-  <a href="https://github.com/paopaogod/AI_SMISHING"><img src="./assets/btn-source.svg" width="240" alt="View source" /></a>
+  <a href="https://github.com/paopaogod/AI_SMISHING"><img src="./assets/btn-project.svg" width="240" alt="View project" /></a>
 </p>
 
 <img src="./assets/sec-03.svg" width="100%" alt="03 Projects" />
