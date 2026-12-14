@@ -43,11 +43,11 @@ Semantic Similarity        nearest match against known scams
 
 <sub><code>03</code> &nbsp; PROJECTS</sub>
 
-| | | |
-|:--|:--|:--|
-| [**Easy-Note**](https://github.com/paopaogod/Easy-Note) | Note-taking web app | <sub>TypeScript</sub> |
-| [**Flower_Shop**](https://github.com/paopaogod/Flower_Shop) | Online flower shop | <sub>TypeScript</sub> |
-| [**TOPUP-YAJOK**](https://github.com/paopaogod/TOPUP-YAJOK) | UID-based game top-up website | <sub>HTML · JavaScript</sub> |
+<table>
+<tr><td><a href="https://github.com/paopaogod/Easy-Note"><b>Easy-Note</b></a></td><td>Note-taking web app</td><td><sub>TypeScript</sub></td></tr>
+<tr><td><a href="https://github.com/paopaogod/Flower_Shop"><b>Flower_Shop</b></a></td><td>Online flower shop</td><td><sub>TypeScript</sub></td></tr>
+<tr><td><a href="https://github.com/paopaogod/TOPUP-YAJOK"><b>TOPUP-YAJOK</b></a></td><td>UID-based game top-up website</td><td><sub>HTML · JavaScript</sub></td></tr>
+</table>
 
 <img src="./assets/divider.svg" width="100%" />
 
