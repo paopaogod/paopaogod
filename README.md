@@ -1,111 +1,100 @@
-<!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=200&section=header&text=Panupong%20Phaiwan&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=On-device%20AI%20%E2%80%A2%20Android%20%E2%80%A2%20Web&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=170&text=PANUPONG%20PHAIWAN&fontSize=42&fontColor=e6e6ff&fontAlignY=42&desc=ON-DEVICE%20AI%20%20%2F%20%20ANDROID%20%20%2F%20%20WEB&descSize=14&descAlignY=68&descColor=00e5ff" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/paopaogod">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6A5AE0&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+Panupong+%F0%9F%91%8B;I+build+AI+that+runs+on+your+phone+%F0%9F%93%B1;Fighting+Thai+SMS+scams+with+NLP+%F0%9F%9B%A1%EF%B8%8F;Student+developer+from+Thailand+%F0%9F%87%B9%F0%9F%87%AD" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=900&color=00E5FF&center=true&vCenter=true&width=620&lines=%3E+building+AI+that+runs+on+your+phone;%3E+fighting+Thai+SMS+scams+with+NLP;%3E+student+developer+%2F+Thailand" alt="typing" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/📍-Thailand-6a11cb?style=flat-square" />
-  <img src="https://img.shields.io/badge/focus-On--device%20NLP-2575fc?style=flat-square" />
-  <img src="https://komarev.com/ghpvc/?username=paopaogod&label=profile%20views&color=6a5ae0&style=flat-square" />
+  <a href="https://github.com/paopaogod/AI_SMISHING"><img src="https://img.shields.io/badge/featured-SmishingGuard-0f0c29?style=for-the-badge&labelColor=24243e" /></a>
+  <img src="https://img.shields.io/badge/based_in-Thailand-0f0c29?style=for-the-badge&labelColor=24243e" />
+  <img src="https://komarev.com/ghpvc/?username=paopaogod&label=views&color=302b63&style=for-the-badge" />
 </p>
 
----
+<br/>
 
-## 🧑‍💻 About me
+### ABOUT
 
-```kotlin
-object Panupong {
-    val from      = "Thailand 🇹🇭"
-    val role      = "Student Developer"
-    val focus     = listOf("On-device AI", "Thai NLP", "Android", "Web")
-    val building  = "SmishingGuard — catches scam SMS before you tap the link"
-    val funFact   = "My phone runs a Thai language model offline 🧠"
-}
+```yaml
+name:      Panupong Phaiwan
+role:      Student Developer
+focus:     [On-device AI, Thai NLP, Android, Web]
+building:  SmishingGuard — scam detection that never leaves your phone
 ```
 
-## 🛠️ Tech stack
+### STACK
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,python,pytorch&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,html,css&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,firebase,git,github,vscode&theme=dark" />
+<p>
+  <img src="https://img.shields.io/badge/Kotlin-0d1117?style=for-the-badge&logo=kotlin&logoColor=7F52FF" />
+  <img src="https://img.shields.io/badge/Jetpack_Compose-0d1117?style=for-the-badge&logo=jetpackcompose&logoColor=4285F4" />
+  <img src="https://img.shields.io/badge/Android-0d1117?style=for-the-badge&logo=android&logoColor=3DDC84" />
+  <img src="https://img.shields.io/badge/ONNX_Runtime-0d1117?style=for-the-badge&logo=onnx&logoColor=ffffff" />
+  <br/>
+  <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=FFD43B" />
+  <img src="https://img.shields.io/badge/PyTorch-0d1117?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" />
+  <img src="https://img.shields.io/badge/Hugging_Face-0d1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E" />
+  <br/>
+  <img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6" />
+  <img src="https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" />
+  <img src="https://img.shields.io/badge/Firebase-0d1117?style=for-the-badge&logo=firebase&logoColor=FFCA28" />
 </p>
 
----
+<br/>
 
-## 🌟 Featured project
+### FEATURED
 
 <table>
 <tr>
-<td width="62%" valign="top">
+<td width="64%" valign="top">
 
-### 🛡️ [SmishingGuard](https://github.com/paopaogod/AI_SMISHING)
+#### [SmishingGuard](https://github.com/paopaogod/AI_SMISHING)
 
-An Android app that **detects Thai scam messages from every app**. It runs **100% on-device**, so no message ever leaves your phone.
+Android app that detects Thai scam messages across every app.
+It runs **fully on-device**: no server, no cloud API, and no message ever leaves the phone.
 
-- 🧠 **AI Intent Classification**: a fine-tuned WangchanBERTa model (ONNX int8)
-- 🔗 **Pattern Matching**: catches shortened links, raw-IP links and OTP requests
-- 🔍 **Semantic Similarity**: compares each message with known scams
+```text
+AI Intent Classification   fine-tuned WangchanBERTa · ONNX int8
+Pattern Matching           short links · raw-IP links · OTP requests
+Semantic Similarity        nearest match against known scams
+```
 
-| Recall | Accuracy | Speed |
-|:---:|:---:|:---:|
-| **94.4%** | 87.1% | ~150 ms |
+| Recall | Accuracy | Test set |
+|:--|:--|:--|
+| **94.4%** | **87.1%** | 621 held-out messages |
 
-<a href="https://github.com/paopaogod/AI_SMISHING/releases/tag/v1.0"><img src="https://img.shields.io/badge/Download-APK%20v1.0-3DDC84?style=for-the-badge&logo=android&logoColor=white" /></a>
-<a href="https://github.com/paopaogod/AI_SMISHING"><img src="https://img.shields.io/badge/View-Repo-181717?style=for-the-badge&logo=github" /></a>
+<a href="https://github.com/paopaogod/AI_SMISHING/releases/tag/v1.0"><img src="https://img.shields.io/badge/Download_APK-v1.0-00e5ff?style=for-the-badge&logo=android&logoColor=0f0c29&labelColor=e6e6ff" /></a>
+<a href="https://github.com/paopaogod/AI_SMISHING"><img src="https://img.shields.io/badge/Source-Repository-302b63?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </td>
-<td width="38%" align="center">
-  <img src="https://raw.githubusercontent.com/paopaogod/AI_SMISHING/main/screenshots/alert.png" width="220" />
+<td width="36%" align="center">
+  <img src="https://raw.githubusercontent.com/paopaogod/AI_SMISHING/main/screenshots/home.png" width="230" />
 </td>
 </tr>
 </table>
 
-## 📂 Other projects
+### PROJECTS
 
-<table>
-<tr>
-<td align="center" width="33%">
-  <h3>📝</h3>
-  <b><a href="https://github.com/paopaogod/Easy-Note">Easy-Note</a></b><br/>
-  <sub>Note-taking web app</sub><br/><br/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-</td>
-<td align="center" width="33%">
-  <h3>🌸</h3>
-  <b><a href="https://github.com/paopaogod/Flower_Shop">Flower_Shop</a></b><br/>
-  <sub>Online flower shop</sub><br/><br/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-</td>
-<td align="center" width="33%">
-  <h3>🎮</h3>
-  <b><a href="https://github.com/paopaogod/TOPUP-YAJOK">TOPUP-YAJOK</a></b><br/>
-  <sub>Game top-up website (UID-based)</sub><br/><br/>
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
-</td>
-</tr>
-</table>
+| Project | Description | Stack |
+|:--|:--|:--|
+| [**Easy-Note**](https://github.com/paopaogod/Easy-Note) | Note-taking web app | `TypeScript` |
+| [**Flower_Shop**](https://github.com/paopaogod/Flower_Shop) | Online flower shop | `TypeScript` |
+| [**TOPUP-YAJOK**](https://github.com/paopaogod/TOPUP-YAJOK) | UID-based game top-up website | `HTML` `JavaScript` |
 
-## 🌱 Currently working on
+### NOW
 
-- 🔬 Research on on-device NLP for Thai smishing detection
-- 👻 A real-time multiplayer typing game with a ghost theme (Socket.IO)
+```text
+→ researching on-device NLP for Thai smishing detection
+→ building a real-time multiplayer typing game (Socket.IO)
+```
 
----
-
-## 📊 GitHub activity
+<br/>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=paopaogod&theme=tokyonight&hide_border=true&border_radius=12" width="49%" />
+  <img src="https://streak-stats.demolab.com?user=paopaogod&background=0f0c29&border=302b63&ring=00e5ff&fire=00e5ff&currStreakNum=e6e6ff&sideNums=e6e6ff&currStreakLabel=00e5ff&sideLabels=9a9ac0&dates=6c6c90&stroke=302b63&border_radius=10" width="60%" />
 </p>
 
-<!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,100:6a11cb&height=110&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:24243e,50:302b63,100:0f0c29&height=4" width="100%" />
 </p>
