@@ -1,70 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Panupong Phaiwan — On-device AI, Android, Web">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Panupong Phaiwan">
   <defs>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
-    </pattern>
-    <radialGradient id="fade" cx="35%" cy="45%" r="75%">
-      <stop offset="0" stop-color="#fff" stop-opacity="1"/>
-      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
-    </radialGradient>
-    <mask id="gridMask"><rect width="1200" height="300" fill="url(#fade)"/></mask>
-    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
-    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="80" y1="0" x2="400" y2="0">
-      <stop offset="0" stop-color="#7c6cff"/>
-      <stop offset="1" stop-color="#00d1ff"/>
-    </linearGradient>
-    <clipPath id="card"><rect width="1200" height="300" rx="18"/></clipPath>
+    <clipPath id="card"><rect width="1200" height="300" rx="16"/></clipPath>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#00d1ff" stop-opacity=".18"/><stop offset="1" stop-color="#00d1ff" stop-opacity="0"/></radialGradient>
     <style>
-      .name   { font: 600 62px 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif; fill: #f2f2f7; letter-spacing: -1px;
-                animation: rise 1.2s cubic-bezier(.2,.7,.2,1) both; }
-      .eyebrow{ font: 500 13px 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; fill: #7c6cff; letter-spacing: 4px;
-                animation: rise 1.2s .15s cubic-bezier(.2,.7,.2,1) both; }
-      .tag    { font: 400 18px 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; fill: #9a9ab5; opacity: 0;
-                animation: cycle 12s infinite; }
-      .t2 { animation-delay: 4s; } .t3 { animation-delay: 8s; }
-      .caret  { font: 400 18px 'Cascadia Code', Consolas, monospace; fill: #00d1ff; animation: blink 1.1s steps(1) infinite; }
-      .draw   { stroke-dasharray: 320; stroke-dashoffset: 320; animation: draw 1.6s .5s cubic-bezier(.6,0,.2,1) forwards; }
-      .orbA   { animation: driftA 18s ease-in-out infinite alternate; }
-      .orbB   { animation: driftB 22s ease-in-out infinite alternate; }
-      .pill   { animation: rise 1.2s .4s cubic-bezier(.2,.7,.2,1) both; }
-      .pillTx { font: 500 13px 'Segoe UI', 'Inter', Arial, sans-serif; fill: #c9c9dc; letter-spacing: .3px; }
-      .pulse  { transform-origin: 953px 64px; animation: pulse 2.4s ease-out infinite; }
-      @keyframes rise   { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
-      @keyframes draw   { to { stroke-dashoffset: 0; } }
-      @keyframes blink  { 50% { opacity: 0; } }
-      @keyframes cycle  { 0% { opacity: 0; transform: translateY(6px); } 4%, 29% { opacity: 1; transform: none; }
-                          34%, 100% { opacity: 0; transform: translateY(-6px); } }
-      @keyframes driftA { from { transform: translate(0,0); } to { transform: translate(140px,40px); } }
-      @keyframes driftB { from { transform: translate(0,0); } to { transform: translate(-160px,-30px); } }
-      @keyframes pulse  { 0% { transform: scale(1); opacity: .55; } 100% { transform: scale(3.2); opacity: 0; } }
-      @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; stroke-dashoffset: 0 !important; }
-                                               .t2, .t3 { opacity: 0 !important; } }
+      .name { font: 600 58px 'Segoe UI', 'Inter', Arial, sans-serif; fill: #f2f2f7; letter-spacing: -1px; animation: rise 1.2s both; }
+      .sub  { font: 400 16px 'Cascadia Code', Consolas, monospace; fill: #8b8ba7; animation: rise 1.2s .3s both; }
+      .sub tspan { fill: #00d1ff; }
+      .edge { stroke: #7c6cff; stroke-opacity: .22; stroke-width: 1; }
+      .node { fill: #0a0a12; stroke: #7c6cff; stroke-opacity: .7; stroke-width: 1.5; }
+      .out  { fill: #00d1ff; }
+      .sig  { stroke: #00d1ff; stroke-width: 2; stroke-linecap: round; stroke-dasharray: 10 400; stroke-dashoffset: 410; animation: flow 3.6s linear infinite; }
+      .s2 { animation-delay: .6s; } .s3 { animation-delay: 1.2s; } .s4 { animation-delay: 1.8s; } .s5 { animation-delay: 2.4s; } .s6 { animation-delay: 3s; }
+      .breath { transform-origin: 1090px 150px; animation: breath 3.6s ease-in-out infinite; }
+      @keyframes flow { to { stroke-dashoffset: 0; } }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      @keyframes breath { 50% { transform: scale(1.25); opacity: .6; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .sig { display: none; } }
     </style>
   </defs>
-
   <g clip-path="url(#card)">
     <rect width="1200" height="300" fill="#0a0a12"/>
-    <g filter="url(#blur)">
-      <circle class="orbA" cx="860" cy="80"  r="150" fill="#5b4bff" fill-opacity="0.32"/>
-      <circle class="orbB" cx="1020" cy="250" r="130" fill="#00b8e6" fill-opacity="0.22"/>
-    </g>
-    <rect width="1200" height="300" fill="url(#grid)" mask="url(#gridMask)"/>
-    <rect x="0.5" y="0.5" width="1199" height="299" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+    <circle cx="1090" cy="150" r="120" fill="url(#glow)" class="breath"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="16" fill="none" stroke="#fff" stroke-opacity="0.08"/>
+
+  <!-- network: input (x=760) → hidden (x=900) → output (x=1090) -->
+  <g class="edge">
+    <path d="M760 70L900 100M760 70L900 200M760 150L900 100M760 150L900 200M760 230L900 100M760 230L900 200M900 100L1090 150M900 200L1090 150M760 150L900 150M900 150L1090 150M760 70L900 150M760 230L900 150"/>
+  </g>
+  <g fill="none">
+    <path class="sig"    d="M760 70L900 100L1090 150"/>
+    <path class="sig s2" d="M760 230L900 200L1090 150"/>
+    <path class="sig s3" d="M760 150L900 150L1090 150"/>
+    <path class="sig s4" d="M760 70L900 200L1090 150"/>
+    <path class="sig s5" d="M760 230L900 100L1090 150"/>
+    <path class="sig s6" d="M760 150L900 100L1090 150"/>
+  </g>
+  <g>
+    <circle class="node" cx="760" cy="70" r="7"/><circle class="node" cx="760" cy="150" r="7"/><circle class="node" cx="760" cy="230" r="7"/>
+    <circle class="node" cx="900" cy="100" r="7"/><circle class="node" cx="900" cy="150" r="7"/><circle class="node" cx="900" cy="200" r="7"/>
+    <circle class="out" cx="1090" cy="150" r="9"/>
   </g>
 
-  <text class="eyebrow" x="80" y="92">ON-DEVICE AI  /  ANDROID  /  WEB</text>
-  <text class="name" x="78" y="160">Panupong Phaiwan</text>
-  <path class="draw" d="M80 186H400" stroke="url(#line)" stroke-width="2" stroke-linecap="round" fill="none"/>
-
-  <text x="80" y="232"><tspan class="caret">›</tspan></text>
-  <text class="tag"    x="104" y="232">building AI that runs entirely on your phone</text>
-  <text class="tag t2" x="104" y="232">detecting Thai scam messages with NLP</text>
-  <text class="tag t3" x="104" y="232">student developer, based in Thailand</text>
-
-  <g class="pill">
-    <rect x="935" y="46" width="210" height="36" rx="18" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.10"/>
-    <circle class="pulse" cx="953" cy="64" r="4" fill="#3ddc84"/>
-    <circle cx="953" cy="64" r="4" fill="#3ddc84"/>
-    <text class="pillTx" x="967" y="68.5">Building SmishingGuard</text>
-  </g>
+  <text class="name" x="78" y="150">Panupong Phaiwan</text>
+  <text class="sub" x="80" y="196"><tspan>›</tspan> on-device AI · android · web</text>
 </svg>
