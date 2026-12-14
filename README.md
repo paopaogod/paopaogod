@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Panupong Phaiwan — On-device AI / Thai NLP / Android / Web" />
+  <img src="./assets/header-cyber.svg" width="100%" alt="Panupong Phaiwan — On-device AI / Thai NLP / Android / Web" />
 </p>
 
 <img src="./assets/sec-01.svg" width="100%" alt="01 About" />
